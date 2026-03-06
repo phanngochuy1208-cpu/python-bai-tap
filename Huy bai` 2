@@ -1,0 +1,14 @@
+#bai2
+float xA,yA,xB,yB,AB;
+
+printf("Nhap A(xA,yA): ");
+scanf("%f%f",&xA,&yA);
+
+printf("Nhap B(xB,yB): ");
+scanf("%f%f",&xB,&yB);
+
+AB = sqrt(pow(xB-xA,2) + pow(yB-yA,2));
+
+printf("|AB| = %.4f",AB);
+
+return 0;
